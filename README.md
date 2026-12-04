@@ -4,9 +4,9 @@
 
 Apna Durg is a mobile-first local community and business discovery platform for Durg, Chhattisgarh.
 
-## Current status
+## Live test preview
 
-This repository contains the first frontend prototype (React + Vite + TypeScript + PWA shell). The current feed and directory use sample data stored in the browser session. No real user accounts, posts, business submissions, bookings, or payments are connected yet.
+The first preview uses sample data. Likes, filters, draft posts and the business form are browser-only and are not shared with other users. Do not enter sensitive or real personal information into this preview.
 
 ## Run locally
 
@@ -24,12 +24,15 @@ npm run build
 npm run preview
 ```
 
-## Deploy
+## GitHub Pages preview
 
-Build command: `npm run build`  
-Output directory: `dist`
+1. Open repository **Settings → Pages**.
+2. Under **Build and deployment → Source**, choose **GitHub Actions**.
+3. Open **Actions → Deploy Apna Durg to GitHub Pages**.
+4. Choose **Run workflow** on branch `main`.
+5. When deployment succeeds, open the published URL shown by the workflow.
 
-The app can be deployed as a static site to Cloudflare Pages. Connect this repository and select the build command and output directory above.
+The Vite base path is configured for `/apna-durg/`.
 
 ## Roadmap
 
@@ -37,23 +40,18 @@ The app can be deployed as a static site to Cloudflare Pages. Connect this repos
 - [x] Community feed interactions (demo/local state)
 - [x] Shop and service discovery screens (sample listings)
 - [x] PWA manifest and service worker shell
-- [ ] Supabase database, authentication and Row Level Security
-- [ ] Real post creation, image uploads and moderation
+- [x] GitHub Actions build verification
+- [x] GitHub Pages deployment workflow
+- [x] Initial Supabase schema and Row Level Security policies
+- [ ] Create Supabase project and configure the project URL/publishable key
+- [ ] Connect real authentication, posts, image uploads and moderation
 - [ ] Business owner onboarding and admin approval
 - [ ] Local events, jobs and marketplace
 - [ ] Production privacy, safety and backup review
 
-## Project principles
-
-- Hindi-friendly, simple, mobile-first experience
-- Basic browsing should remain free
-- User phone numbers are private unless explicitly shared
-- Public business listings require moderation
-- Never publish unverified emergency or civic alerts
-
 ## Security
 
-Do not commit secrets, Supabase service-role keys, or private environment files. Production database access must use Row Level Security (RLS) and least-privilege policies.
+Never commit Supabase service-role keys, passwords, or private environment files. The browser must only use a Supabase publishable/anon key protected by Row Level Security (RLS). Do not make real personal or business contact data public without explicit consent.
 
 ## License
 

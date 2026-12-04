@@ -15,10 +15,10 @@ const categories = [
 ];
 
 const businesses = [
-  { name: "Sharma Electricals", category: "Electrical & Hardware", area: "Ganjpara", type: "Shop", icon: "💡", rating: "New listing" },
+  { name: "Sharma Electricals", category: "Electrical & Hardware", area: "Ganjpara", type: "Shop", icon: "💡", rating: "Sample profile" },
   { name: "City Computer Care", category: "Computer Repair", area: "Indira Market", type: "Service", icon: "💻", rating: "Demo profile" },
   { name: "Khan Auto Service", category: "Two-wheeler Mechanic", area: "Station Road", type: "Service", icon: "🛵", rating: "Demo profile" },
-  { name: "Fresh Basket", category: "Grocery & Daily Needs", area: "Padmanabhpur", type: "Shop", icon: "🥬", rating: "New listing" },
+  { name: "Fresh Basket", category: "Grocery & Daily Needs", area: "Padmanabhpur", type: "Shop", icon: "🥬", rating: "Sample profile" },
 ];
 
 const initialPosts: Post[] = [
@@ -94,7 +94,7 @@ function App() {
       <main>
         <section className="hero">
           <div className="hero-copy">
-            <span className="eyebrow">YOUR CITY. YOUR PEOPLE.</span>
+            <span className="demo-badge">TEST PREVIEW · SAMPLE DATA</span><span className="eyebrow">YOUR CITY. YOUR PEOPLE.</span>
             <h1>Durg mein jo chahiye,<br /><em>Apna Durg</em> par khojiye.</h1>
             <p>Apne shehar ke logon, local dukano aur services se ek hi jagah judiyе.</p>
             <label className="search-box">
